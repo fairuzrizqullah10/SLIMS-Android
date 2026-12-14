@@ -1,0 +1,2 @@
+# SLIMS Android — prototipe uji
+Gunakan repository private yang disetujui perusahaan. Upload seluruh isi termasuk .github/workflows/build.yml dan app. Actions > Build SLIMS APK. Unduh artifact SLIMS-APK dan ekstrak SLIMS.apk. Debug APK hanya untuk pengujian. Uji login, GPS, kamera, unggah foto, dan BA PDF; tautan eksternal dapat membuka browser. Jangan unggah kredensial atau data pelanggan. Produksi membutuhkan signing key tetap dan distribusi resmi.
